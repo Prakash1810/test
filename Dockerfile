@@ -12,3 +12,5 @@ COPY ${DEPENDENCY}/BOOT-INF/classes ${appDir}
 EXPOSE 8081 5005
 
 ENTRYPOINT ["java","-cp","com/kubernetes/demo/*:lib/*:.","com.kubernetes.demo.K8SDemoApplication"]
+
+# new feacture added
